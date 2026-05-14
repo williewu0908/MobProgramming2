@@ -1,0 +1,25 @@
+# Java 編譯輸出的檔案
+*.class
+bin/
+out/
+build/
+*.jar
+
+# Eclipse 相關專案設定檔 (若組員使用其他 IDE，建議不要上傳)
+.settings/
+.classpath
+.project
+
+# VS Code 相關專案設定檔
+.vscode/
+
+# IntelliJ IDEA 相關專案設定檔
+.idea/
+*.iml
+
+# 作業系統產生的快取檔
+.DS_Store
+Thumbs.db
+
+# 過程中產生的暫存文字檔 (例如先前解析的 PDF 文字檔)
+pdf_text.txt
